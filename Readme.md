@@ -199,19 +199,25 @@
 <tr>
 <td align="center" width="33%" valign="top" style="border: 1px solid #363636; border-radius: 8px; padding: 20px;">
 
-<img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797088232/proj-8_e4ijhf.jpg" width="100%" alt="UpDraft AI" />
+<img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797088232/proj-8_e4ijhf.jpg" width="100%" height="120px" alt="UpDraft AI" />
 
 <h3><font color="#08CC7E">UpDraft AI</font></h3>
 
 <p align="center">
-  <a href="https://YOUR_LIVE_LINK.com">
+  <!-- <a href="https://YOUR_LIVE_LINK.com">
     <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091018/Group_8_ombqq5.png" width="14" height="14" align="absmiddle" alt="Link" />
     <font color="#ffffff"><strong>Live Demo</strong></font>
+  </a> -->
+  <a href="https://YOUR_LIVE_LINK.com">
+  <h5>
+    <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091017/Vector_wgxxdl.png" width="14" height="14" align="absmiddle" alt="GitHub" />
+    <font color="#ffffff">Live Demo</font></h5>
   </a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="https://github.com/Fouzia-Oreen/YOUR_REPO">
+  <h5>
     <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091017/Vector_wgxxdl.png" width="14" height="14" align="absmiddle" alt="GitHub" />
-    <font color="#ffffff"><strong>Source Code</strong></font>
+    <font color="#ffffff">UpDraft AI</font></h5>
   </a>
 </p>
 
