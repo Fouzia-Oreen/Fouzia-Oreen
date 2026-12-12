@@ -213,7 +213,6 @@
     <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091017/Vector_wgxxdl.png" width="14" height="14" align="absmiddle" alt="GitHub" />
     <font color="#ffffff">Live Demo</font></h5>
   </a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="https://github.com/Fouzia-Oreen/YOUR_REPO">
   <h5>
     <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091017/Vector_wgxxdl.png" width="14" height="14" align="absmiddle" alt="GitHub" />
