@@ -1,70 +1,102 @@
 <div align="center">
-  
-<h1><font color="#00ff95">Fouzia Oreen</font></h1>
 
-### Full-Stack Software Engineer | MERN & Next.js Specialist | AI SaaS Architect
+<!-- Replace the src below with your hosted banner URL (Cloudinary or GitHub repo path) -->
+<img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797093125/Group_12_qfndw2.png" width="100%" alt="Fouzia Oreen - Full Stack Software Engineer Banner" />
+
+<br /><br />
+
+<h1><font color="#08CC7E">Fouzia Oreen</font></h1>
+
+### Full-Stack Software Engineer | ERP, POS & Inventory Systems | AI-Powered SaaS Architect
+
+<p align="center">
+  I build software that helps businesses run smoother and solve real, everyday operational problems.
+</p>
 
 <div align="center">
-  
-[![Portfolio](https://img.shields.io/badge/-Portfolio-FF6867?style=for-the-badge&logo=vercel&logoColor=white)](https://fouziaoreen.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fouziaoreen)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fouzia-Oreen)
-[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Fouzia__Oreen)
-  
+
+<p align="center">
+  <a href="https://fouziaoreen.com">
+    <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091018/Group_8_ombqq5.png" width="14" height="14" align="absmiddle" alt="Portfolio" />
+    <font color="#c3f3e0"><strong>Portfolio</strong></font>
+  </a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/fouziaoreen">
+    <img src="https://img.icons8.com/ios-filled/24/08CC7E/linkedin.png" width="14" height="14" align="absmiddle" alt="LinkedIn" />
+    <font color="#c3f3e0"><strong>LinkedIn</strong></font>
+  </a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://github.com/Fouzia-Oreen">
+    <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091017/Vector_wgxxdl.png" width="14" height="14" align="absmiddle" alt="GitHub" />
+    <font color="#c3f3e0"><strong>GitHub</strong></font>
+  </a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://x.com/Fouzia__Oreen">
+    <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797092623/Vector_2_ackznc.png" width="12" height="12" align="absmiddle" alt="Twitter / X" />
+    <font color="#c3f3e0"><strong>Twitter / X</strong></font>
+  </a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="mailto:contact@fouziaoreen.com">
+    <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091724/Group_7_ly18s6.png" width="14" height="12" align="absmiddle" alt="Contact" />
+    <font color="#c3f3e0"><strong>Contact</strong></font>
+  </a>
+</p>
+
 </div>
 </div>
 
 <br />
 
-## 📌 Professional Summary
+## 📌 About Me
 
-> **5+ years** of experience architecting production-grade SaaS platforms, AI-powered applications, and enterprise-grade web solutions. Specializing in **MERN Stack**, **Next.js**, and **cloud-native architectures** with a passion for creating scalable, maintainable, and pixel-perfect digital experiences.
+> **6+ years** of hands-on experience designing, architecting, and shipping scalable web applications, **custom ERP & POS platforms**, **multi-vendor e-commerce ecosystems**, and **AI-powered SaaS products**. I focus on pairing clean, intuitive interfaces with dependable back-end systems that hold up under real operational workloads.
 
+<br />
 
-<div align="center"> 
-<h3>🎯 Core Expertise</h1>
+<div align="center">
+<h3>🎯 Core Engineering Pillars</h3>
 <table width="100%" border="0" cellpadding="12">
 <tr>
-<td width="50%" valign="top" style="border: 1px solid #363636; border-radius: 8px; padding: 16px;">
+<td width="50%" valign="top" style="border: 1px solid #089763; border-radius: 8px; padding: 16px;">
 
-<p><strong> SaaS & System Architecture</strong></p>
+<p><strong>🏢 ERP, POS & Business Systems</strong></p>
 
-- Multi-tenant microservice applications 
-- Database design & optimization
-- Containerization with Docker
-- CI/CD pipeline automation
+- Modular ERP suites (Inventory, Sales, Production & HR)
+- Multi-branch POS with real-time kitchen/order sync
+- Granular multi-role RBAC & tenant isolation
+- Automated reporting, invoicing & audit workflows
 
 </td>
-<td width="50%" valign="top" style="border: 1px solid #363636; border-radius: 8px; padding: 16px;">
+<td width="50%" valign="top" style="border: 1px solid #089763; border-radius: 8px; padding: 16px;">
 
-<p><strong> Frontend Engineering</strong></p>
+<p><strong>⚡ Frontend & Product Craft</strong></p>
 
-- React & Next.js (App Router)
-- TypeScript & Redux Toolkit
-- Performance optimization
-- Responsive UI/UX implementation
+- React & Next.js (App Router, SSR/SSG)
+- TypeScript, Redux Toolkit & Zustand
+- Responsive, accessible, high-speed UIs
+- Data-dense dashboards & interactive workflows
 
 </td>
 </tr>
-<tr >
-<td width="50%" valign="top" style="border: 1px solid #363636; border-radius: 8px; padding: 16px;">
+<tr>
+<td width="50%" valign="top" style="border: 1px solid #089763; border-radius: 8px; padding: 16px;">
 
-<p><strong> Backend Development</strong></p>
+<p><strong>⚙️ Backend & System Architecture</strong></p>
 
-- Node.js, Express, NestJS
-- RESTful APIs & GraphQL
-- JWT & OAuth authentication
-- WebSocket real-time features
+- Node.js, Express.js, NestJS & Python
+- Scalable REST APIs, GraphQL & WebSockets
+- PostgreSQL, Prisma, MongoDB & Redis caching
+- Dockerized services & CI/CD pipelines
 
 </td>
-<td width="50%" valign="top" style="border: 1px solid #363636; border-radius: 8px; padding: 16px;">
+<td width="50%" valign="top" style="border: 1px solid #089763; border-radius: 8px; padding: 16px;">
 
-<p><strong> Payment & Integration</strong></p>
+<p><strong>💳 Payments, AI & Integrations</strong></p>
 
-- Stripe & SSLCommerz
-- PayPal & Braintree
-- Webhook management
-- Subscription billing systems
+- Stripe, SSLCommerz, PayPal & split payouts
+- Practical AI workflows (OpenAI & Gemini APIs)
+- Webhook pipelines & background job queues
+- Third-party CRM, ERP & logistics integrations
 
 </td>
 </tr>
@@ -75,76 +107,91 @@
 
 ## 💼 Professional Journey
 
-###  Full-Stack Software Engineer | Freelance
-*2023 – Present*
+### Full-Stack Software Engineer (SaaS, ERP & POS Systems) · *Freelance & Contract*
+*2022 – Present · Remote*
 
-- Architected **AI-driven SaaS platforms** including a resume builder with OpenAI integration and a multi-store POS system with isolated Docker containers
-- Implemented **secure payment infrastructure** using Stripe Connect and SSLCommerz, enabling seamless multi-vendor transactions
-- Engineered **analytics dashboards** and course management systems for enterprise LMS platforms
-- Optimized Next.js applications achieving **90+ Lighthouse scores** for Core Web Vitals
+- Architected modular **ERP and operations platforms** covering inventory tracking, sales pipelines, order fulfillment, and multi-role administration
+- Built **AeroTable POS**, a multi-branch restaurant POS & management platform featuring real-time synchronization, role-based permissions, and multi-gateway payments (**Stripe & SSLCommerz**)
+- Delivered **50+ production web apps, SaaS platforms, and multi-vendor marketplaces** with consistent 5-star client ratings across the USA, UK, Canada, and the Middle East
+- Engineered high-integrity database schemas (**PostgreSQL, Prisma, MongoDB**), Redis caching layers, and containerized **Docker** deployments
 
-###  Software Engineer | Ingenious Group
-*2021 – 2023*
+### Junior Web Developer · *Ingenious Group*
+*May 2021 – Jun 2022 · Dhaka, Bangladesh*
 
-- Built **reusable component libraries** with React/TypeScript, reducing development time by **30%**
-- Improved application performance through **Redux Toolkit optimization**, minimizing unnecessary re-renders
-- Collaborated in **agile teams** delivering pixel-perfect interfaces from Figma designs
+- Built reusable **React & TypeScript** component libraries for business websites and internal operational tools, accelerating feature delivery by **30%**
+- Reduced page load times and unnecessary re-renders through **Redux Toolkit** state optimization and code splitting
+- Translated Figma designs into responsive, accessible, SEO-ready interfaces within agile product sprints
+
+### Frontend Developer (React.js / Next.js) · *Freelance*
+*Jul 2019 – Mar 2021 · Remote*
+
+- Delivered **50+ conversion-focused frontend applications** using React.js, Next.js, Tailwind CSS, and Framer Motion for international startups and brands
+- Tuned Core Web Vitals, accessibility compliance, and technical SEO across SPA and SSR web builds
 
 <br />
 
-## 🚀 Featured Projects
+## 🚀 Featured Systems & Products
 
 <div align="center">
-
-<div align="center">
-
 <table width="100%" border="0" cellpadding="12">
 <tr>
 <td align="center" width="33%" valign="top" style="border: 1px solid #363636; border-radius: 8px; padding: 20px;">
 
-<img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1783264420/UpDraft-thumbnail_zkgzjm.png"  width="100%" height="100%" alt="UpDraft Resume Builder Logo" />
+<img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797088231/proj-9_u2z7ux.jpg" width="100%" alt="AeroTable POS" />
 
-<h3><font color="#446DB3">UpDraft AI</font></h3>
+<h3><font color="#08CC7E">AeroTable POS</font></h3>
 
 <p align="center">
-  <sub>
-    Resume Builder with <ins>ATS Check, AI Writer, and One-Click Job Tailoring</ins> designed for noob to professionals.
-  </sub>
+  <a href="https://YOUR_LIVE_LINK.com">
+    <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091018/Group_8_ombqq5.png" width="14" height="14" align="absmiddle" alt="Link" />
+    <font color="#ffffff"><strong>Live Demo</strong></font>
+  </a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://github.com/Fouzia-Oreen/YOUR_REPO">
+    <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091017/Vector_wgxxdl.png" width="14" height="14" align="absmiddle" alt="GitHub" />
+    <font color="#ffffff"><strong>Source Code</strong></font>
+  </a>
 </p>
-
-[![LiveDemo](https://img.shields.io/badge/LiveDemo-FF7156?style=for-the-badge&logo=Color=white)](https://github.com/Fouzia-Oreen/Genora.Ai)
 
 </td>
 
 <td align="center" width="33%" valign="top" style="border: 1px solid #363636; border-radius: 8px; padding: 20px;">
 
-<img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1782935274/Group_1321315063_qi61gb.png" width="100%" height="100%"  alt="POS Logo" />
+<img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797088232/proj-7_vl2low.jpg" width="100%" alt="Organic Farm" />
 
-<h3><font color="#22e97b">AeroTable POS</font></h3>
+<h3><font color="#08CC7E">Organic Farm</font></h3>
 
 <p align="center">
-  <sub>
-    <ins>Smart Restaurant POS & Management System</ins> with ultra-fast billing and order processing.
-  </sub>
+  <a href="https://YOUR_LIVE_LINK.com">
+    <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091018/Group_8_ombqq5.png" width="14" height="14" align="absmiddle" alt="Link" />
+    <font color="#ffffff"><strong>Live Demo</strong></font>
+  </a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://github.com/Fouzia-Oreen/YOUR_REPO">
+    <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091017/Vector_wgxxdl.png" width="14" height="14" align="absmiddle" alt="GitHub" />
+    <font color="#ffffff"><strong>Source Code</strong></font>
+  </a>
 </p>
-
-[![LiveDemo](https://img.shields.io/badge/LiveDemo-22E97B?style=for-the-badge&logo=Color=black)](https://github.com/Fouzia-Oreen/pos-marketplace)
 
 </td>
 
 <td align="center" width="33%" valign="top" style="border: 1px solid #363636; border-radius: 8px; padding: 20px;">
 
-<img src=https://res.cloudinary.com/fouziaoreen/image/upload/v1782681948/invoice-flow_zxmcxe.png width="100%" height="100%" alt="Invoice Flow Logo" />
+<img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797088230/proj-3_laszrv.jpg" width="100%" alt="Invoice Flow" />
 
-<h3><font color="#7851DD"> Invoice Flow</font></h3>
+<h3><font color="#08CC7E">Invoice Flow</font></h3>
 
 <p align="center">
-  <sub>
-    SaaS platform with <ins>voice-activated invoicing, multi-role dashboards, and dark mode UI</ins>.
-  </sub>
+  <a href="https://YOUR_LIVE_LINK.com">
+    <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091018/Group_8_ombqq5.png" width="14" height="14" align="absmiddle" alt="Link" />
+    <font color="#ffffff"><strong>Live Demo</strong></font>
+  </a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://github.com/Fouzia-Oreen/YOUR_REPO">
+    <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091017/Vector_wgxxdl.png" width="14" height="14" align="absmiddle" alt="GitHub" />
+    <font color="#ffffff"><strong>Source Code</strong></font>
+  </a>
 </p>
-
-[![LiveDemo](https://img.shields.io/badge/LiveDemo-7851DD?style=for-the-badge&logo=logoColor=white)](https://github.com/Fouzia-Oreen/IntelliVoice-Modern-Invoice-Management-SaaS)
 
 </td>
 </tr>
@@ -152,118 +199,90 @@
 <tr>
 <td align="center" width="33%" valign="top" style="border: 1px solid #363636; border-radius: 8px; padding: 20px;">
 
-<img src=https://res.cloudinary.com/fouziaoreen/image/upload/v1783372519/hiremind-thumbnail_but6vh.png width="100%" height="100%" alt="Hire Mind Logo" />
+<img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797088232/proj-8_e4ijhf.jpg" width="100%" alt="UpDraft AI" />
 
-<h3><font color="#0965F8"> Hire Mind</font></h3>
+<h3><font color="#08CC7E">UpDraft AI</font></h3>
 
 <p align="center">
-  <sub>
-    An <ins>AI-Powered Interview Preparation Platform</ins> with subscription management.
-  </sub>
+  <a href="https://YOUR_LIVE_LINK.com">
+    <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091018/Group_8_ombqq5.png" width="14" height="14" align="absmiddle" alt="Link" />
+    <font color="#ffffff"><strong>Live Demo</strong></font>
+  </a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://github.com/Fouzia-Oreen/YOUR_REPO">
+    <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091017/Vector_wgxxdl.png" width="14" height="14" align="absmiddle" alt="GitHub" />
+    <font color="#ffffff"><strong>Source Code</strong></font>
+  </a>
 </p>
-
-[![LiveDemo](https://img.shields.io/badge/LiveDemo-0965F8?style=for-the-badge&logo=link&logoColor=white)](https://github.com/Fouzia-Oreen/HireMind-AI-Powered-Interview-Preparation-Platform)
 
 </td>
 
 <td align="center" width="33%" valign="top" style="border: 1px solid #363636; border-radius: 8px; padding: 20px;">
 
-<img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1782685134/organicfarm_lfpvzt.png" width="100%" height="100%" alt="Organic Farm Logo" />
+<img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797088231/proj-6_eaj4cq.jpg" width="100%" alt="Hire Mind" />
 
-<h3><font color="5E9446"> Organic Farm</font></h3>
+<h3><font color="#08CC7E">Hire Mind</font></h3>
 
 <p align="center">
-  <sub>
-    Multi-vendor e-commerce with <ins>multi-tenant</ins> architecture featuring <ins>split payments & inventory</ins> management.
-  </sub>
+  <a href="https://YOUR_LIVE_LINK.com">
+    <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091018/Group_8_ombqq5.png" width="14" height="14" align="absmiddle" alt="Link" />
+    <font color="#ffffff"><strong>Live Demo</strong></font>
+  </a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://github.com/Fouzia-Oreen/YOUR_REPO">
+    <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091017/Vector_wgxxdl.png" width="14" height="14" align="absmiddle" alt="GitHub" />
+    <font color="#ffffff"><strong>Source Code</strong></font>
+  </a>
 </p>
-
-[![LiveDemo](https://img.shields.io/badge/LiveDemo-5E9446?style=for-the-badge&logo=link&logoColor=white)](https://github.com/Fouzia-Oreen/organic-farm)
 
 </td>
 
 <td align="center" width="33%" valign="top" style="border: 1px solid #363636; border-radius: 8px; padding: 20px;">
 
-<img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1783379877/rsz_1brightbrainz-thumbnail_xncwkw.png" width="100%" height="100%" alt="LMS Logo" />
+<img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797088231/proj-5_pc4ld1.jpg" width="100%" alt="BrightBrainz LMS" />
 
-<h3><font color="#177FFF"> BrightBrainz LMS</font></h3>
+<h3><font color="#08CC7E">BrightBrainz LMS</font></h3>
 
 <p align="center">
-  <sub>
-    Comprehensive LMS platform with <ins>multi-role dashboards, analytical pacing & certification</ins>.
-  </sub>
+  <a href="https://YOUR_LIVE_LINK.com">
+    <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091018/Group_8_ombqq5.png" width="14" height="14" align="absmiddle" alt="Link" />
+    <font color="#ffffff"><strong>Live Demo</strong></font>
+  </a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://github.com/Fouzia-Oreen/YOUR_REPO">
+    <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1797091017/Vector_wgxxdl.png" width="14" height="14" align="absmiddle" alt="GitHub" />
+    <font color="#ffffff"><strong>Source Code</strong></font>
+  </a>
 </p>
-
-[![LiveDemo](https://img.shields.io/badge/LiveDemo-FF6D63?style=for-the-badge&logo=link&logoColor=white)](https://github.com/Fouzia-Oreen/brain-gems)
 
 </td>
 </tr>
 </table>
-
-</div>
 </div>
 
 <br />
 
-## 🛠️ Technology Arsenal
+## 🛠️ Tech Stack & Architecture
 
-### 💻 Programming Languages
-`JavaScript` • `TypeScript` • `Python`
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | `TypeScript` · `JavaScript (ES6+)` · `Python` · `SQL` |
+| **Frontend** | `React` · `Next.js` · `Tailwind CSS` · `Redux Toolkit` · `Zustand` · `Framer Motion` |
+| **Backend & APIs** | `Node.js` · `Express.js` · `NestJS` · `REST APIs` · `GraphQL` · `Socket.IO` · `BullMQ` |
+| **Databases & ORMs** | `PostgreSQL` · `Prisma` · `MongoDB` · `Mongoose` · `Redis` · `Firebase` · `Supabase` |
+| **Auth & Payments** | `Clerk` · `JWT / OAuth2` · `RBAC` · `Stripe` · `SSLCommerz` · `PayPal` |
+| **AI & Automation** | `OpenAI API` · `Google Gemini` · `LLM Workflows` · `Webhook Pipelines` |
+| **Cloud & DevOps** | `Docker` · `AWS` · `Vercel` · `Git` · `GitHub Actions` |
 
----
-
-### 🎨 Frontend Engineering
-`React` • `Next.js` • `Redux Toolkit` • `Tailwind CSS` • `Sass` • `Bootstrap`
-
----
-
-### ⚙️ Backend Engineering
-`Node.js` • `Express.js` • `NestJS` • `REST APIs` • `Authentication` • `WebSockets`
-
----
-
-### 🗄️ Databases & ORM
-`MongoDB` • `PostgreSQL` • `Prisma` • `Firebase` • `Supabase`
-
----
-
-### 💳 Payments & Commerce
-`Stripe` • `PayPal`
-
----
-
-### ☁️ Cloud & DevOps
-`Docker` • `Redis` • `AWS` • `Vercel` • `Netlify` • `Git` • `GitHub`
-
----
-
-### 🤖 AI Engineering
-`OpenAI API` • `Google Gemini` • `Hugging Face` • `Prompt Engineering` • `AI Automation`
-
----
-
-### 🎨 Design & Developer Tools
-`Figma` • `Postman` • `VS Code` • `Cursor`
-
-<br/>
+<br />
 
 ## 🌱 Current Focus
 
 ```mermaid
 graph LR
-    A[Agentic AI Systems] --> B[LLM Orchestration]
-    B --> C[Autonomous Workflows]
-    D[System Design] --> E[High Availability]
-    E --> F[Database Replication]
-    G[Cloud Native] --> H[Serverless Architectures]
-    H --> I[Kubernetes Orchestration]
-```
-<br/>
-<div align="center">
-  
-### Open to exciting opportunities, collaborations, and innovative projects.
-
-⭐ If you find my work interesting, feel free to connect or explore my repositories.
-
-</div>
-
+    A[Enterprise ERP Suites] --> B[Inventory & Production]
+    B --> C[Multi-Branch POS]
+    D[AI SaaS Architecture] --> E[Agentic Workflows]
+    E --> F[Automated Operations]
+    G[Distributed Systems] --> H[Event-Driven Queues]
+    H --> I[High-Availability APIs]
